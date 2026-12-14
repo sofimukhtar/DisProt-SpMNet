@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+
+# large or regenerated data
+data/raw/*
+data/intermediate/*
+data/embeddings/*
+data/splits/*.fasta
+!data/splits/idr_seqs.fasta
+data/splits/cdhit_c03*
+!data/**/.gitkeep
+results/*
+!results/.gitkeep
+pdb_match_results/
+*.pt
+data/splits/pairs/
