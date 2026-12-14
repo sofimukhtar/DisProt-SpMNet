@@ -1,0 +1,15 @@
+Region-level cross-split audit, 25% homology split (regions >= 20 residues; Needleman-Wunsch,
+BLOSUM62, gap open -10, gap extend -0.5; pairs with >= 80% coverage of the shorter region)
+
+sets         n_a  n_b   pairs    pairs_cov80  max_identity_%
+train-val    735  160   117,600   96,387      43.75
+train-test   735  172   126,420  104,289      55.00
+val-test     160  172    27,520   22,792      41.67
+
+Background (same alignments, training regions shuffled to keep composition):
+                         pairs_cov80   max    99.9th pct   n >= 0.40   n >= 0.35
+shuffled training        200,573       0.522  0.360        50          303
+observed train-vs-other  200,676       0.550  0.364        62          371
+
+The highest region-level identities are short, compositionally biased segments (Ser/Arg-, Lys- or
+Gly-rich); their distribution matches the composition-preserving shuffled background.

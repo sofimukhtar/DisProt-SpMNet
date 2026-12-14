@@ -1,0 +1,50 @@
+########################################
+# Program: garnier
+# Rundate: Thu  5 Nov 2026 14:36:02
+# Commandline: garnier
+#    -sequence p27.fa
+#    -outfile p27.garnier
+#    -auto
+# Report_format: tagseq
+# Report_file: p27.garnier
+########################################
+
+#=======================================
+#
+# Sequence: p27_38_90     from: 1   to: 53
+# HitCount: 12
+#
+# DCH = 0, DCS = 0
+# 
+#  Please cite:
+#  Garnier, Osguthorpe and Robson (1978) J. Mol. Biol. 120:97-120
+# 
+#
+#=======================================
+
+          .   10    .   20    .   30    .   40    .   50
+      HEELTRDLEKHCRDMEEASQRKWNFDFQNHKPLEGKYEWQEVEKGSLPEF
+helix HHHHHHHHHHHHHHHHHHHHH              HHHHHHH        
+sheet                                                  E
+turns                      TT TTTT      T       TTT   T 
+ coil                        C    CCCCCC           CCC  
+      0
+      YYR
+helix    
+sheet EE 
+turns   T
+ coil    
+
+#---------------------------------------
+#
+#  Residue totals: H: 28   E:  3   T: 12   C: 10
+#         percent: H: 75.7 E:  8.1 T: 32.4 C: 27.0
+#
+#---------------------------------------
+
+#---------------------------------------
+# Total_sequences: 1
+# Total_length: 53
+# Reported_sequences: 1
+# Reported_hitcount: 12
+#---------------------------------------

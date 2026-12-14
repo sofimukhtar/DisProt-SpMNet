@@ -1,0 +1,9 @@
+{"region": "IDP_34 | DP00018 | P46527 (p27Kip1) residues 38-90 | PDB 1JSU chain C",
+ "sequence": "HEELTRDLEKHCRDMEEASQRKWNFDFQNHKPLEGKYEWQEVEKGSLPEFYYR",
+ "actual_dssp": "HHHHHHHHHHHHTTTTHHHHHHHTEETTTTEECSSSSCCEEEETTSSCGGGGC",
+ "GOR I (EMBOSS garnier 6.6.0, run locally)": "HHHHHHHHHHHHHHHHHHHHHTTCTTTTCCCCCCTHHHHHHHTTTCCCTEEET",
+ "PSIPRED 4.1 single-sequence (github.com/psipred/psipred, run locally)": "CHHHHHHHHHHHCHHHHHHHHHCCCCCCCCCCCCCCCEEEECHHCCCCCCCCC",
+ "JPred4 web server (Jnet 2.3.1, job jp_thMhDYK, 5 Nov 2026)": "--HHHHHHHHHHHHHHHHHHHH---------------EEEEE-----------",
+ "NetSurfP-3.0 web server (5 Nov 2026), q8": "CCHHHHHHHHHHHHHHHHHHHHTTCCCTTCCCCCTCCCCCCCCCCCCCCCCCC",
+ "NetSurfP-3.0 web server (5 Nov 2026), q3": "CCHHHHHHHHHHHHHHHHHHHHCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+ "notes": "PSIPRED web server and SOPMA were unavailable (maintenance) on 5 Nov 2026. All predictions use the 53-residue region sequence only."}
