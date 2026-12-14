@@ -1,0 +1,4 @@
+sets	pairs	pairs_cov80	max_identity
+train-val	156880	141701	29.91
+train-test	169600	152238	29.77
+val-test	37000	33220	29.58

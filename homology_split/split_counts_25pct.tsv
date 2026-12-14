@@ -1,0 +1,4 @@
+set	clusters	proteins	regions	windows	residues	dssp	phipsi
+train	718	889	1748	1774	50162	48864	46296
+val	150	186	380	381	10000	9743	8534
+test	129	161	377	379	10758	10275	9719
